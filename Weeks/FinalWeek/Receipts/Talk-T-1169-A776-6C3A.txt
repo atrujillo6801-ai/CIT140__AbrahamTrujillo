@@ -1,0 +1,120 @@
+CIT 140 Final Alternative
+Monday, December 14, 2026 · Room B217
+Dr. Malik Stalbert
+
+Abraham Trujillo
+Report T-1169-A776-6C3A
+Personal copy · not submitted
+Check-in · 12/14/2026, 11:59:44 AM PT
+Standard worksheets complete · 0 of 3
+
+━━━━━━━━━━━━━━━━━━━━
+1. Artificial Intelligence and Emerging Technologies
+
+MY NOTES
+—
+
+WORKSHEET
+What everyday task would you like help with?
+—
+
+If you could hand one part of that task to AI, which part would you choose? What would you check yourself?
+—
+
+Imagine the tool gives you a convincing wrong answer. How could you catch it before anyone relies on it?
+—
+
+THE CREATOR SHEET
+Where are you starting?
+I have an acoustic guitar, a loop pedal, and a microphone, but before I start any of the recording process, I am going to make a chart of the music and make arrangement notes to try out and eliminate if they don't serve the mood of the music.
+
+What do you want to create, and for whom?
+I want to create a cover video of a song, using strictly acoustic instruments. It is primarily for my personal entertainment and creative exercise, but I want it to be sufficiently entertaining for my immediate friends and family that I share it with.
+
+What will you see if it works?
+I want to see a multiframe video showing what is being done for each part.
+
+Who belongs on your team? Give each person a job.
+Videographer
+Recording Engineer
+Mixer
+Instrumentalist
+Vocalist
+Video Editor
+
+What will you delegate to AI?
+I would ask AI to help me create interesting motion in the video to maintain visual interest. Possible motions would be camera panning, zooming in and out, and perhaps completely recreating the background of the room.
+
+What tools will you use? What decision stays yours?
+Logic as my DAW to record and mix my final arrangement. A loop pedal to record and review arrangements before deciding the final iteration. Final Cut Pro as my video editing software.
+
+Media · What needs to be made?
+Music charts. Include possible video notes as well.
+Arrangement map in the DAW session to save guesswork once recording.
+
+Marketing · How will the right people find it?
+I will be posting the video on my Youtube channel and my social media, so that it reaches the people who are interested in what I post.
+
+Utilities · What repeated work could a tool handle?
+Clicking the record button on the camera and in the looper/DAW. Importing files into the DAW and the video editing software.
+
+Maintenance · How will you know when to update it?
+Take notes in the music chart of what is working from the arrangement during the loop trial process. After every mix listen-back, save a new version if levels need to be adjusted to match the video's audio bandwidth.
+
+Where will you keep the files? What will you document?
+SongProject/ 01-audioFiles, 02-videoFiles, 03-charts
+
+What will you try first, with whom and by when?
+Listen to the original song and make a chart mapping out the movements of the arrangement.
+
+What did the tool or partner suggest?
+It suggested that I start with the arrangement trials and recording, followed by editing the video and mix with reviews after each loop trial, mix, and once weekly until completely.
+
+What did you reject or change? How will you check the revision?
+I actually incorporated a suggestion from ChatGPT to "produce a 30-second acoustic section with two instruments and three video frames" as a low-cost test. I would would probably do that before I finish the arrangement just so I could have a sort of prototype that could give me a big picture of the system and tools being used.
+
+WHAT DID YOU ACTUALLY SEE?
+Which line could you defend with a frame?
+—
+
+Write a different interpretation that still fits the same image.
+—
+
+
+━━━━━━━━━━━━━━━━━━━━
+2. The Legend of the Gatekeeper: A Study in Awesomeness
+
+MY NOTES
+—
+
+WORKSHEET
+Which moment in Dr. Stalbert’s story stayed with you? What did he choose to do in that moment?
+—
+
+Think of something you’d love to create. What would make someone look at it and say, “That’s awesome”?
+—
+
+What could you make or try this week? Who would you show first, and what would you ask them?
+—
+
+
+━━━━━━━━━━━━━━━━━━━━
+3. Systems Analysis and Design
+
+MY NOTES
+—
+
+WORKSHEET
+Pick a familiar process, like checking in today. Who uses it, and what are they trying to get done?
+—
+
+Walk through the steps in order. Where could someone get stuck?
+—
+
+Change one step. What would you watch for the next time someone tries it to see if your change helped?
+—
+
+ROOM MOOD
+No feedback recorded.
+
+The report number identifies the check-in. Confirm class identity separately. Follow the instructor’s submission instructions.
